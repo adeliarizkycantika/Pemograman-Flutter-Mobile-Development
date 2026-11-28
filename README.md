@@ -426,7 +426,7 @@ Materi berikut merupakan rencana pembelajaran lanjutan yang akan dikembangkan se
 Struktur utama berikut disesuaikan dengan folder yang tersedia pada repository.
 
 ```text
-Pemograman-Mobile-Flutter/
+Pemograman-Flutter-Mobile-Development/
 │
 ├── android/
 ├── ios/
@@ -577,13 +577,13 @@ Pastikan perangkat telah memiliki:
 **1. Clone repository**
 
 ```bash
-git clone https://github.com/adeliarizkycantika/Pemograman-Mobile-Flutter.git
+git clone https://github.com/adeliarizkycantika/Pemograman-Flutter-Mobile-Development.git
 ```
 
 **2. Masuk ke folder repository**
 
 ```bash
-cd Pemograman-Mobile-Flutter
+cd Pemograman-Flutter-Mobile-Development
 ```
 
 **3. Periksa lingkungan Flutter**
